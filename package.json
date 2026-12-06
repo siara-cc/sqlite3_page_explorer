@@ -15,7 +15,7 @@
   "license": "Apache-2.0",
   "devDependencies": {
     "electron": "^42.11.16",
-    "shx": "^0.3.4"
+    "shx": "^0.4.0"
   },
   "dependencies": {
     "jquery": "^3.6.4"
